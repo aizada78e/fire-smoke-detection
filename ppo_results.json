@@ -1,0 +1,9 @@
+{
+  "no_alert": 539,
+  "advisory": 272,
+  "critical": 689,
+  "total": 1500,
+  "pct_no_alert": 35.9,
+  "pct_advisory": 18.1,
+  "pct_critical": 45.9
+}
